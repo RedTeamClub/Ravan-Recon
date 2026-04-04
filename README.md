@@ -1,33 +1,50 @@
-# RAVAN
+# 🦅 RAVAN - The Ultimate Recon Intelligence Suite
 
-Bug Bounty Hunting Tools is a script to install the most popular tools used while looking for vulnerabilities for a bug bounty program.
- 
-# Tools
+<p align="center">
+  <img src="https://img.shields.io/badge/Maintained%3F-yes-green.svg" />
+  <img src="https://img.shields.io/badge/License-MIT-blue.svg" />
+  <img src="https://img.shields.io/badge/Shell-Supported-red.svg" />
+</p>
 
-- dirsearch
-- JSParser
-- knockpy
-- lazys3
-- recon_profile
-- sqlmap-dev
-- Sublist3r
-- teh_s3_bucketeers
-- virtual-host-discovery
-- wpscan
-- webscreenshot
-- Massdns
-- Asnlookup
-- Unfurl
-- Waybackurls
-- Httprobe
-- Seclists collection
+**RAVAN** is a powerful automation suite designed for **Bug Bounty Hunters** and **Security Researchers**. It automates the installation and configuration of the most popular tools used for large-scale reconnaissance and vulnerability assessment.
 
-This script also grabs the aliases created and published here:
-https://github.com/RedTeamClub/Ravan
+---
 
+### 🔥 Featured Tools Included
+| Category | Tools |
+| :--- | :--- |
+| **Directory Brute** | dirsearch, virtual-host-discovery |
+| **JS / S3 Analysis** | JSParser, lazys3, teh_s3_bucketeers |
+| **Subdomain Recon** | knockpy, Sublist3r, Massdns |
+| **Vulnerability** | sqlmap, wpscan, Httprobe |
+| **Data Collection** | Seclists, Waybackurls, Unfurl |
 
-# Installing
-- git clone https://github.com/RedTeamClub/Ravan
-- cd RAVAN
-- chmod +x install.sh
-- ./install.sh
+---
+
+### 🚀 Quick Start & Installation
+
+To deploy the RAVAN suite on your Kali/Ubuntu environment:
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/RedTeamClub/Ravan
+
+# 2. Navigate to the directory
+cd Ravan
+
+# 3. Grant execution permissions
+chmod +x install.sh
+
+# 4. Launch the automated installer
+./install.sh
+```
+
+---
+
+### 🛡️ Disclaimer
+This tool is for **educational purposes and authorized security assessment only**. The authors are not responsible for any misuse of this tool.
+
+---
+<p align="center">
+  <b>Developed with ❤️ by <a href="https://github.com/RedTeamClub">RedTeamClub</a></b>
+</p>
