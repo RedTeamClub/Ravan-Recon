@@ -1,52 +1,41 @@
-# 🦅 RAVAN - The Ultimate Recon Intelligence Suite
+# Ravan-Recon — Automated Reconnaissance & Security Tooling Suite
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Maintained%3F-yes-green.svg" />
-  <img src="https://img.shields.io/badge/License-MIT-blue.svg" />
-  <img src="https://img.shields.io/badge/Shell-Supported-red.svg" />
+  <img src="https://img.shields.io/badge/Maintained-Yes-2ea44f.svg" alt="Maintained" />
+  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License" />
+  <img src="https://img.shields.io/badge/Platform-Kali%20%7C%20Ubuntu-red.svg" alt="Platform" />
 </p>
 
-**RAVAN** is a powerful automation suite designed for **Bug Bounty Hunters** and **Security Researchers**. It automates the installation and configuration of the most popular tools used for large-scale reconnaissance and vulnerability assessment.
+**Ravan-Recon** is an automated reconnaissance environment bootstrapper for **Security Researchers** and **Bug Bounty Hunters**. It provisions core system dependencies, Go-based recon utilities, and curated wordlists/scanners in a reproducible `~/tools` workspace.
 
 ---
 
-### 🔥 Featured Tools Included
+## Included Tooling
+
 | Category | Tools |
 | :--- | :--- |
-| **Directory Brute** | dirsearch, virtual-host-discovery |
-| **JS / S3 Analysis** | JSParser, lazys3, teh_s3_bucketeers |
-| **Subdomain Recon** | knockpy, Sublist3r, Massdns |
-| **Vulnerability** | sqlmap, wpscan, Httprobe |
-| **Data Collection** | Seclists, Waybackurls, Unfurl |
+| **Subdomain & DNS** | `Sublist3r`, `massdns` |
+| **HTTP & Content Discovery** | `httprobe`, `dirsearch`, `waybackurls`, `unfurl` |
+| **Vulnerability Assessment** | `sqlmap` |
+| **Wordlists** | `SecLists` |
 
 ---
 
-### 🚀 Quick Start & Installation
-
-To deploy the RAVAN suite on your Kali/Ubuntu environment:
+## Quick Start
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/RedTeamClub/Ravan
-
-# 2. Navigate to the directory
-cd Ravan
-
-# 3. Grant execution permissions
+git clone https://github.com/RedTeamClub/Ravan-Recon.git
+cd Ravan-Recon
 chmod +x install.sh
-
-# 4. Launch the automated installer
 ./install.sh
 ```
 
 ---
 
-### 🛡️ Disclaimer
-This tool is for **educational purposes and authorized security assessment only**. The authors are not responsible for any misuse of this tool.
+## Disclaimer
+
+This repository is intended **exclusively for educational research and authorized security assessments**. Always obtain explicit written permission before testing any target.
 
 ---
-<p align="center">
-  <b>Developed with ❤️ by <a href="https://github.com/RedTeamClub">RedTeamClub</a></b>
-</p>
 
-<!-- Last Updated for Profile Aesthetics -->
+Maintained by **Jeet Chaudhary**
